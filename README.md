@@ -181,17 +181,19 @@ Markdown 文本
 
 ### Giscus 评论
 
-文章页底部已挂载 Giscus 评论区（`components/GiscusComments.tsx`，客户端渲染，避免 SSR 冲突）。评论配置已内置默认值（`chiyu349/Roti`），如需更换仓库，可用以下 `NEXT_PUBLIC_GISCUS_*` 环境变量覆盖（复制 `.env.example` 为 `.env.local` 并按需填写）：
+文章页底部已挂载 Giscus 评论区（`components/GiscusComments.tsx`，客户端渲染，避免 SSR 冲突）。配置方式：到 [giscus.app](https://giscus.app) 选择 GitHub 仓库（需开启 Discussions 并安装 giscus App），复制生成的参数，然后复制 `.env.example` 为 `.env` 并填写：
 
 | 环境变量 | 必填 | 说明 |
 | --- | --- | --- |
-| `NEXT_PUBLIC_GISCUS_REPO` | ❌ | 形如 `用户名/仓库名`，默认 `chiyu349/Roti` |
-| `NEXT_PUBLIC_GISCUS_REPO_ID` | ❌ | giscus.app 生成的 Repo ID，默认 `R_kgDOT8X1bA` |
+| `NEXT_PUBLIC_GISCUS_REPO` | ✅ | 形如 `用户名/仓库名`（如 `chiyu349/Roti`） |
+| `NEXT_PUBLIC_GISCUS_REPO_ID` | ✅ | giscus.app 生成的 Repo ID |
 | `NEXT_PUBLIC_GISCUS_CATEGORY` | ❌ | 评论分类，默认 `General` |
-| `NEXT_PUBLIC_GISCUS_CATEGORY_ID` | ❌ | giscus.app 生成的 Category ID，默认 `DIC_kwDOT8X1bM4DDpRX` |
+| `NEXT_PUBLIC_GISCUS_CATEGORY_ID` | ✅ | giscus.app 生成的 Category ID |
 | `NEXT_PUBLIC_GISCUS_MAPPING` | ❌ | 文章映射：`pathname`（默认）/ `url` / `title` / `og:title` / `specific` |
 | `NEXT_PUBLIC_GISCUS_LANG` | ❌ | 界面语言，默认 `zh-CN` |
 | `NEXT_PUBLIC_GISCUS_THEME` | ❌ | giscus 主题名，默认 `preferred_color_scheme`（跟随系统，可替换为 giscus 内置主题名） |
+
+缺失任一必需项时，评论区自动隐藏（优雅降级）。
 
 ### Pagefind 全文搜索
 
