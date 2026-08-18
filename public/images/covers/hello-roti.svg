@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e3c8"/>
+      <stop offset="1" stop-color="#d9a441"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#fffdf7" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fffdf7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="600" cy="300" r="260" fill="url(#glow)"/>
+  <g stroke="#b96414" stroke-width="10" stroke-linecap="round">
+    <path d="M600 320 V170" />
+    <path d="M470 180 c-8 26 6 44 6 44 M730 180 c8 26 -6 44 -6 44" fill="none"/>
+  </g>
+  <g fill="#b96414">
+    <ellipse cx="540" cy="176" rx="22" ry="40" transform="rotate(-26 540 176)"/>
+    <ellipse cx="660" cy="176" rx="22" ry="40" transform="rotate(26 660 176)"/>
+    <ellipse cx="552" cy="140" rx="19" ry="34" transform="rotate(-22 552 140)"/>
+    <ellipse cx="648" cy="140" rx="19" ry="34" transform="rotate(22 648 140)"/>
+  </g>
+  <circle cx="600" cy="330" r="150" fill="#fffdf7" opacity="0.92"/>
+  <circle cx="600" cy="330" r="150" fill="none" stroke="#b96414" stroke-width="14"/>
+  <g fill="#8f4a10">
+    <circle cx="555" cy="290" r="9"/>
+    <circle cx="640" cy="350" r="9"/>
+    <circle cx="580" cy="380" r="7"/>
+    <circle cx="645" cy="295" r="7"/>
+    <circle cx="545" cy="340" r="7"/>
+    <circle cx="620" cy="365" r="6"/>
+    <circle cx="575" cy="320" r="6"/>
+  </g>
+  <text x="600" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#8f4a10" opacity="0.85">hello-roti</text>
+</svg>
